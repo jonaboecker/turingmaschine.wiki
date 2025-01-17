@@ -1,6 +1,6 @@
 # Turingmaschine zum Anfassen TMZA-Wiki!
 ## Bedienung
-* Transport und Vorbereitung der Turingmaschine
+* [Transport und Vorbereitung der Turingmaschine](https://github.com/jonaboecker/turingmaschine/wiki/Transport-und-Vorbereitung-der-Turingmaschine)
 * Syntax der Sprachen
 * Bedienung der Benutzeroberfläche
 
