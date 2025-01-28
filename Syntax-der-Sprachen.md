@@ -19,8 +19,7 @@ Die [turingmachinesimulator.com-Syntax](https://turingmachinesimulator.com/) ist
 
    - `name`: Der Name der Turingmaschine.
    - `init`: Der Initialzustand, in dem die Maschine startet.
-   - `accept`: Eine Liste von akzeptierenden Zuständen. Gibt es keinen akzeptierenden Zustand darf die 
-               `accept`-Marke nicht verwendet werden
+   - `accept`: Eine Liste von akzeptierenden Zuständen. Gibt es keinen akzeptierenden Zustand darf die `accept`-Marke nicht verwendet werden
 
 2. **Übergangsfunktionen (Delta-Funktionen):**
    ```
