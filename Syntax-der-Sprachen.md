@@ -70,9 +70,11 @@ Die [turingmachine.io-Syntax](https://turingmachine.io/) bietet eine alternative
 1. **Initiale Konfiguration**:
    ```
    start state: [Startzustand]
+   accept states: [Akzeptierender_Zustand_1], [Akzeptierender_Zustand_2], ...
    table:
    ```
    - `start state`: Der Startzustand der Maschine.
+   - `accept states`: Eine Liste von akzeptierenden Zuständen. Gibt es keinen akzeptierenden Zustand darf die `accept`-Marke nicht verwendet werden
    - `table`: Beginn der Zustandsübergangstabelle.
 
 2. **Übergangstabelle:**
