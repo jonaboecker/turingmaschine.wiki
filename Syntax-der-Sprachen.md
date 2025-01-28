@@ -6,7 +6,7 @@ Diese Anleitung beschreibt, wie Sie Turingmaschinenprogramme für die TMzA erste
 
 ## turingmachinesimulator.com-Syntax
 
-Die turingmachinesimulator.com-Syntax ist wie folgt definiert:
+Die [turingmachinesimulator.com-Syntax](https://turingmachinesimulator.com/) ist wie folgt definiert:
 
 ### Struktur:
 
@@ -63,7 +63,7 @@ Alle anderen Symbole werden als Fehler interpretiert.
 
 ## turingmachine.io-Syntax
 
-Die turingmachine.io-Syntax bietet eine alternative Beschreibung der Turingmaschine und ist wie folgt aufgebaut:
+Die [turingmachine.io-Syntax](https://turingmachine.io/) bietet eine alternative Beschreibung der Turingmaschine und ist wie folgt aufgebaut:
 
 ### Struktur:
 
