@@ -11,12 +11,12 @@ Diese Dokumentation beschreibt detailliert den Zusammenbau und Verkabelung der t
 ### Kalibrierung
 
 1. **Spannungs-Modul**
-**Vor dem erstmaligen Bedienen, das Potentiometer mindestens 10-mal gegen den Uhrzeigersinn drehen!**
+***Vor dem erstmaligen Bedienen, das Potentiometer mindestens 10-mal gegen den Uhrzeigersinn drehen!***
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Spannungswandler_bedienung.png?raw=true)
 
-**Nach Anschluss der Eingangsspannung und Multimeter, Potentiometer im Uhrzeigersinn drehen, bis der Betrag der Spannung circa 12V beträgt.**
-**Eingangslast darf 2A nicht übersteigen**
+***Nach Anschluss der Eingangsspannung und Multimeter, Potentiometer im Uhrzeigersinn drehen, bis der Betrag der Spannung circa 12V beträgt.***
+***Eingangslast darf 2A nicht übersteigen***
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Spannungswandler_Kalibrierung.jpg?raw=true)
 
