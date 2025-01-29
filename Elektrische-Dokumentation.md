@@ -1,4 +1,4 @@
-# Benutzeranleitung: Syntax für Turingmaschinen
+# Benutzeranleitung: Elektronik für Turingmaschine
 
 Diese Dokumentation beschreibt detailliert den Zusammenbau und Verkabelung der technischen und elektrischen Umsetzung der Turingmaschine. Zudem werden alle Konfigurationsschritte bezüglich der Hardware und das mögliche Austauschen defekter Bauteile besprochen.
 
@@ -6,18 +6,11 @@ Diese Dokumentation beschreibt detailliert den Zusammenbau und Verkabelung der t
 
 ## Schrittmotoren Treiber-Modul
 
-### Datenblätter:
+### Pinbelegung:
 
-1. **Konfigurationsabschnitt** (am Anfang des Codes):
-   ```
-   name: [Name_der_Maschine]
-   init: [Initialzustand]
-   accept: [Akzeptierender_Zustand_1], [Akzeptierender_Zustand_2], ...
-   ```
+1. **Schrittmotor**:
 
-   - `name`: Der Name der Turingmaschine.
-   - `init`: Der Initialzustand, in dem die Maschine startet.
-   - `accept`: Eine Liste von akzeptierenden Zuständen. Gibt es keinen akzeptierenden Zustand darf die `accept`-Marke nicht verwendet werden
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/17HE19-2004S_Steppermotor_Pinout.png?raw=true)
 
 2. **Übergangsfunktionen (Delta-Funktionen):**
    ```
