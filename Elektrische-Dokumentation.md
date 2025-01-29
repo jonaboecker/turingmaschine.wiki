@@ -6,6 +6,18 @@ Diese Dokumentation beschreibt detailliert den Zusammenbau und Verkabelung der t
 
 ## Schrittmotoren Treiber-Modul
 
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Steppermotor_controlling_and_voltage_supply_module.jpg?raw=true)
+
+### Kalibrierung
+
+1. **Spannungs-Modul**
+
+![](?raw=true)
+
+2. **Treiber-Modul**
+
+![](?raw=true)
+
 ### Pinbelegung und Ansteuerung:
 
 1. **Schrittmotor**:
@@ -35,4 +47,5 @@ Diese Dokumentation beschreibt detailliert den Zusammenbau und Verkabelung der t
 | Ground 12V | GROUND |
 | +5V | VDD |
 | Ground 5V | GROUND |
+
 
