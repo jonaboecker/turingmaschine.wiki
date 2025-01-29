@@ -58,6 +58,16 @@ Diese Dokumentation beschreibt detailliert den Zusammenbau und Verkabelung der t
 | +5V | VDD |
 | Ground 5V | GROUND |
 
+### Schaltplan
+***unvollständig***
+
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Schaltplan_Steppermotor_Modul.png?raw=true)
+
 ### Driver and Stepper Motor Guide
 [Guide](https://www.diyengineers.com/2022/04/21/a4988-how-to-use-with-arduino-or-nodemcu-esp8266/) 
 
+---
+
+## LED-Modul
+
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/RGB_LED_Voltage_supply_module.jpg?raw=true)
