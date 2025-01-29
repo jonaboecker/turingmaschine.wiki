@@ -27,11 +27,12 @@ Diese Dokumentation beschreibt detailliert den Zusammenbau und Verkabelung der t
 
 4. **Stromversorgung**
 
+#### Mit auf Treiber-Modul verbaut
 
-| Voltage | Driver Pin | Pin Position |
-|---------------|---------------|---------------|
-| +12V | VMOT | 8 |
-| Ground 12V | GROUND | 9 |
-| +5V | VDD | 14 |
-| Ground 5V | GROUND | 15 |
+| Voltage | Driver Pin |
+|---------------|---------------|
+| +12V | VMOT |
+| Ground 12V | GROUND |
+| +5V | VDD |
+| Ground 5V | GROUND |
 
