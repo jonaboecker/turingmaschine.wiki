@@ -11,6 +11,7 @@ Diese Dokumentation beschreibt detailliert den Zusammenbau und Verkabelung der t
 ### Kalibrierung
 
 1. **Spannungs-Modul**
+
 ***Vor dem erstmaligen Bedienen, das Potentiometer mindestens 10-mal gegen den Uhrzeigersinn drehen!***
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Spannungswandler_bedienung.png?raw=true)
