@@ -24,7 +24,7 @@ Diese Dokumentation beschreibt detailliert den Zusammenbau und Verkabelung der t
 
 ***Für das Begrenzen des Stroms für den Schrittmotor kann folgende Faustregel hergezogen werden: (Schrittmotor Ampere per Phase in Ampere) / 2.5 Ohm
 
-![](?raw=true)
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Treiber_Kalibrieren.jpg?raw=true)
 
 ### Pinbelegung und Ansteuerung:
 
