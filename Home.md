@@ -6,7 +6,7 @@
 * Um lokal auf deinem eigenen Gerät zu testen ob dein Code von unserer Turingmaschine ausgeführt werden kann kannst du die Schritte in der [ReadMe](https://github.com/jonaboecker/turingmaschine/blob/main/README.md) ausführen.
 
 ## Technische Dokumentation
-* [Technischer Aufbau der Turingmaschine/ Schaltpläne](https://github.com/jonaboecker/turingmaschine/wiki/Technischer-Aufbau-der-Turingmaschine--Schaltpl%C3%A4ne)
+* [Elektrische Dokumentation der Turingmaschine/ Schaltpläne](https://github.com/jonaboecker/turingmaschine/wiki/Elektrische-Dokumentation)
 * [Konfiguration Raspberry](https://github.com/jonaboecker/turingmaschine/wiki/Konfiguration-Raspberry)
 * [Konfiguration Arduino](https://github.com/jonaboecker/turingmaschine/wiki/Konfiguration-Arduino)
 
