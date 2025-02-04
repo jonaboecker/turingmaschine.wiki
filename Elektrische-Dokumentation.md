@@ -74,9 +74,9 @@ Diese Dokumentation beschreibt detailliert den Zusammenbau und Verkabelung der t
 
 | Voltage & Arduino | Driver Pin |
 |---------------|---------------|
-| +5V | Supply + |
-| Ground 5V | Supply GROUND |
-| Arduino GROUND |  |
-| Arduino D4 | Controll Pin |
+| +5V | 1 |
+| Ground 5V | 2 |
+| Arduino GROUND | 3 |
+| Arduino D4 | 3 |
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/RGB_LED_Voltage_supply_module.jpg?raw=true)
