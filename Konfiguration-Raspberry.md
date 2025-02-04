@@ -58,8 +58,8 @@ Zunächst sollte jedoch getestet werden, ob dieser nicht bereits aktiviert ist.
 ***Hierzu sind folgenden Schritte nötig:***
 - Öffnen Sie das Terminal
 - Führen Sie folgenden Befehl aus: ```sudo raspi-config nonint get_i2c```
-- Falls Sie eine ***0*** als Wert erhalten: I²C ist aktiv
-- Falls Sie eine ***1*** als Wert erhalten: I²C ist inaktiv
+- Falls Sie eine ***0*** als Wert erhalten: I²C ist ***aktiv***
+- Falls Sie eine ***1*** als Wert erhalten: I²C ist ***inaktiv***
 
 ***Wenn I²C inaktiv ist:***
 - Öffnen Sie das Terminal
