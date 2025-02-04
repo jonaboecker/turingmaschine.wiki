@@ -21,7 +21,7 @@ Es gibt zwei Möglichkeiten, die Datei zu bearbeiten.
 - Navigieren Sie zu den Ordner ```/firmware```
 - Öffnen Sie die Datei ```config.txt```
 - Kopieren und ersetzen Sie den Inhalt folgender, auf dem Repository zur Verfügung gestellten Datei
-```[config.txt](https://github.com/jonaboecker/turingmaschine/blob/main/raspberry/config%20files/config_working.txt)```
+***[config.txt](https://github.com/jonaboecker/turingmaschine/blob/main/raspberry/config%20files/config_working.txt)***
 , in die geöffnete ```config.txt```
 
 
