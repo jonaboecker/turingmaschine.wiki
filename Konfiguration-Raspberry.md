@@ -8,7 +8,7 @@ Diese Dokumentation beschreibt die Konfiguration des Raspberry Pi 5. Alle Konfig
 
 Zur Konfiguration des Displays und der Verifizierung der Touchfunktion sind folgende Schritte zu befolgen:
 
-### Initiale Konfiguration
+### Initiale Konfiguration [Q1](https://www.diyengineers.com/2022/04/21/a4988-how-to-use-with-arduino-or-nodemcu-esp8266/)
 
 #### **config.txt**:
 Zu finden unter: 
@@ -76,8 +76,8 @@ Um zu testen, ob durch den aktivierten I²C-Bus ein Touch-Display erkannt wird:
 - Falls kein Gerät verbunden ist:
 ![](https://cdn-learn.adafruit.com/assets/assets/000/104/695/original/sensors_Screenshot_from_2021-09-16_11-05-56.png?1631815818?raw=true)
 
+### Weitere Quellen und Debug möglichkeiten
+- #11
+[Offizielle Raspberry Pi Dokumentation](https://www.raspberrypi.com/documentation/accessories/display.html
 
-
-
-[Q1](https://www.diyengineers.com/2022/04/21/a4988-how-to-use-with-arduino-or-nodemcu-esp8266/) 
 
