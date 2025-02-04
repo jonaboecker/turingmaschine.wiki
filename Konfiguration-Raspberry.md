@@ -12,15 +12,15 @@ Zur Konfiguration des Displays und der Verifizierung der Touchfunktion sind folg
 
 1. **config.txt**:
 Zu finden unter: 
-'''/boot/firmware/''' 
+```/boot/firmware/``` 
 
 Es gibt zwei Möglichkeiten, die Datei zu bearbeiten.
 1. **Über PC**:
 - Stecken Sie die SD_Karte in Ihren PC
 - Öffnen Sie die ***bootfs***-Partition
-- Navigieren Sie zu den Ordner '''/firmware/'''
-- Öffnen Sie die Datei '''config.txt'''
-- Kopieren und ersetzen Sie den Inhalt folgender, auf dem Repository zur Verfügung gestellten Datei, in die geöffnete ***config.txt***
+- Navigieren Sie zu den Ordner ```/firmware/```
+- Öffnen Sie die Datei ```config.txt```
+- Kopieren und ersetzen Sie den Inhalt folgender, auf dem Repository zur Verfügung gestellten Datei, in die geöffnete ```config.txt```
 [config.txt](https://github.com/jonaboecker/turingmaschine/blob/main/raspberry/config%20files/config_working.txt) 
 
 2. **Über Raspberry Pi**
