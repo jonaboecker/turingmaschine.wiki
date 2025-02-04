@@ -77,8 +77,10 @@ Um zu testen, ob durch den aktivierten I²C-Bus ein Touch-Display erkannt wird:
 ![](https://cdn-learn.adafruit.com/assets/assets/000/104/695/original/sensors_Screenshot_from_2021-09-16_11-05-56.png?1631815818?raw=true)
 
 ### Weitere Quellen und Debug Möglichkeiten
+
 ***Debugging***
 - [Raspberry konfigurieren](https://github.com/jonaboecker/turingmaschine/issues/11)
+
 ***Official Docs***
 - [Offizielle Raspberry Pi Dokumentation](https://www.raspberrypi.com/documentation/accessories/display.html
 
