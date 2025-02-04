@@ -72,9 +72,9 @@ Um zu testen, ob durch den aktivierten I²C-Bus ein Touch-Display erkannt wird:
 - Führen Sie folgenden Befehl aus, um die nötigen Tools zur Prüfung zu installieren: ```sudo apt-get install i2c-tools```
 - Führen Sie folgenden Befehl aus, um erkannte I²C-Devices abzugreifen: ```i2cdetect -y 1```
 - Falls ein Gerät erkannt wurde:
-![](https://learn.adafruit.com/assets/104693?raw=true)
+![](https://cdn-learn.adafruit.com/assets/assets/000/104/693/original/sensors_Screenshot_from_2021-09-16_10-55-46.png?1631814965?raw=true)
 - Falls kein Gerät verbunden ist:
-![](https://learn.adafruit.com/assets/104695?raw=true)
+![](https://cdn-learn.adafruit.com/assets/assets/000/104/695/original/sensors_Screenshot_from_2021-09-16_11-05-56.png?1631815818?raw=true)
 
 
 
