@@ -5,7 +5,7 @@ Dieses Projekt hat das Ziel, eine funktionierende Turing-Maschine zu bauen, die 
 
 Ein zentraler Bestandteil der Planung ist die Analyse verschiedener Bauansätze – von LEGO über Holz bis hin zu anderen Materialien. Anschließend wird ein Konzept ausgewählt, das sich innerhalb des verfügbaren Zeit- und Budgetrahmens umsetzen lässt.  
 
-Das Projekt wird im Wintersemester 2023/24 von einer Studentengruppe im Rahmen eines Themenprojekts unter der Leitung von Professor Stäahle durchgeführt und soll als Lehrmittel für den Unterricht dienen.  
+Das Projekt wird im Wintersemester 2024/25 von einer Studentengruppe im Rahmen eines Themenprojekts unter der Leitung von Professor Stäahle durchgeführt und soll als Lehrmittel für den Unterricht dienen.  
 
 ## Ursprünglicher Plan
 - In Bearbeitung
