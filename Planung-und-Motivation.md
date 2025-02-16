@@ -9,21 +9,29 @@ Das Projekt wird im Wintersemester 2024/25 von einer Studentengruppe im Rahmen e
 
 ## Ursprünglicher Plan  
 
-Der ursprüngliche Plan bestand aus zwei getrennten Einheiten zur Steuerung der Turing-Maschine:  
+Der ursprüngliche Plan bestand aus zwei getrennten Einheiten zur Steuerung der Turing-Maschine:
 
-### Ein Roboter, gesteuert von einem Raspberry Pi  
-Der Roboter steuert zwei Motoren, wird über ein Display angesteuert und liest einen Farbsensor aus.  
+## Ein Roboter, gesteuert von einem Raspberry Pi
 
-### Ein Arduino zur Steuerung des LED-Bands  
-Der Arduino ist für die Steuerung eines LED-Bandes verantwortlich. Zusätzlich nutzt er ein Kupferband, auf das der Roboter tippt, um durch Widerstandsmessung zu bestimmen, vor welcher LED er sich befindet.  
+**Aufgaben:**
+- Steuerung von zwei Motoren
+- Display-Ansteuerung
+- Farbsensor-Auswertung
 
-Der Zusammenbau und die Stromversorgung sind wie folgt geregelt:  
+## Ein Arduino zur Steuerung des LED-Bands
 
-### Zusammenbau auf einer Platte  
-Alle Komponenten werden auf einer gemeinsamen Platte montiert, um eine stabile und kompakte Bauweise zu gewährleisten.  
+**Aufgabe:**
+- Steuerung eines LED-Bandes
+- Nutzung eines Kupferbands zur **Widerstandsmessung**, um zu bestimmen, auf welcher LED sich der Roboter befindet
 
-### Stromversorgung per Netzteil  
-Die Stromversorgung erfolgt über ein Netzteil, wobei das **LED-Band (24V)** als Hauptverbraucher den größten Leistungsbedarf hat. Andere Komponenten mit abweichenden Spannungsanforderungen werden über geeignete **Spannungswandler** versorgt.  
+## Zusammenbau auf einer Platte
+
+Alle Komponenten werden auf einer gemeinsamen Platte montiert, um eine **stabile und kompakte Bauweise** zu gewährleisten.
+
+## Stromversorgung per Netzteil
+- **Hauptverbraucher:** **LED-Band (24V)** mit dem größten Leistungsbedarf
+- **Weitere Komponenten:** Werden über **geeignete Spannungswandler** mit ihren jeweiligen Spannungen versorgt
+
 - In Bearbeitung
 
 ## Abweichungen
