@@ -83,8 +83,10 @@ Diese Dokumentation beschreibt detailliert den Zusammenbau und Verkabelung der t
 
 ---
 
-## TCS230 Farbsensor
+## TCS3200 Farbsensor
 ***Der Farbsensor verwendet Photodioden und Filter, um Licht in drei Farbkanälen (Rot, Grün, Blau) zu messen.***
+
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/TCS3200_Pinout.png?raw=true)
 
 ### Pinbelegung und Ansteuerung:
 | Voltage & Arduino | Raspberry Pi Pin | Beschreibung |
