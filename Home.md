@@ -1,4 +1,5 @@
 # Turingmaschine zum Anfassen TMZA-Wiki!
+* [Planung und Motivation](https://github.com/jonaboecker/turingmaschine/wiki/Planung-und-Motivation)
 ## Bedienung
 * [Transport und Vorbereitung der Turingmaschine](https://github.com/jonaboecker/turingmaschine/wiki/Transport-und-Vorbereitung-der-Turingmaschine)
 * [Syntax der Sprachen](https://github.com/jonaboecker/turingmaschine/wiki/Syntax-der-Sprachen)
