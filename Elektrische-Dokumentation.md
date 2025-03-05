@@ -77,6 +77,30 @@ Diese Dokumentation beschreibt detailliert den Zusammenbau und Verkabelung der t
 | +5V | 1 |
 | Ground 5V | 2 |
 | Arduino GROUND | 3 |
-| Arduino D4 | 3 |
+| Arduino D4 | 4 |
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/RGB_LED_Voltage_supply_module.jpg?raw=true)
+
+---
+
+## TCS230 Farbsensor
+***Der Farbsensor verwendet Photodioden und Filter, um Licht in drei Farbkanälen (Rot, Grün, Blau) zu messen.***
+
+### Pinbelegung und Ansteuerung:
+| Voltage & Arduino | Raspberry Pi Pin | Beschreibung |
+|---------------|------------------|--------------|
+| +5V           | -                | Versorgungsspannung |
+| Ground        | -                | Masse |
+| S0            | Pin 16 (GPIO23)  | Steuerung für Frequenz-Skalierung |
+| S1            | Pin 18 (GPIO24)  | Steuerung für Frequenz-Skalierung |
+| S2            | Pin 13 (GPIO27)  | Auswahl der Fotodioden (Rot, Grün, Blau) |
+| S3            | Pin 15 (GPIO22)  | Auswahl der Fotodioden (Rot, Grün, Blau) |
+| OUT           | Pin 11 (GPIO17)  | PWM-Ausgang (Frequenzsignal für Farbmessung) |
+
+***Pins S2 und S3 steuern den Sensor auf einen der Farbkanäle:***
+- Rot: S2=LOW, S3=LOW
+- Blau: S2=LOW, S3=HIGH
+- Grün: S2=HIGH, S3=HIGH
+
+***Die Pins **S0** und **S1** steuern die **Frequenzausgabe** des Sensors, wodurch die Empfindlichkeit der Ausgabe angepasst werden kann:***
+- **S0=HIGH, S1=HIGH**: **100% Output Frequency (maximale Empfindlichkeit)**
