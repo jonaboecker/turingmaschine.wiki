@@ -100,9 +100,9 @@ Diese Dokumentation beschreibt detailliert den Zusammenbau und Verkabelung der t
 | OUT           | Pin 11 (GPIO17)  | PWM-Ausgang (Frequenzsignal für Farbmessung) |
 
 ***Pins S2 und S3 steuern den Sensor auf einen der Farbkanäle:***
-- Rot: S2=LOW, S3=LOW
-- Blau: S2=LOW, S3=HIGH
-- Grün: S2=HIGH, S3=HIGH
+'''Rot: S2=LOW, S3=LOW'''
+'''Blau: S2=LOW, S3=HIGH'''
+'''Grün: S2=HIGH, S3=HIGH'''
 
 ***Die Pins **S0** und **S1** steuern die **Frequenzausgabe** des Sensors, wodurch die Empfindlichkeit der Ausgabe angepasst werden kann:***
-- **S0=HIGH, S1=HIGH**: **100% Output Frequency (maximale Empfindlichkeit)**
+'''*S0=HIGH, S1=HIGH**: **100% Output Frequency (maximale Empfindlichkeit)'''
