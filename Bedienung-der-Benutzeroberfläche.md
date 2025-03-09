@@ -43,8 +43,9 @@ Das System prüft automatisch Ihr Programm auf Fehler und zeigt gegebenenfalls F
 ## Aktuelles Programm
 
 **Programm-Status**
-- Der aktuelle Zustand (State) wird oben angezeigt
-- Die Anzahl der ausgeführten Schritte (Steps) wird darunter eingeblendet
+- Der aktuelle Zustand (Aktueller TM State) wird zusammen mit dem Programmnamen oben angezeigt
+- Die Anzahl der ausgeführten Schritte (Ausgeführte Schritte) wird darunter eingeblendet
+- Die Aktuelle Position des Roboters, basierend auf den LEDs (Aktuelle Position) wird als letztes angezeigt
 
 **Steuerungselemente**
 Der aktuelle Steuerungsstatus leuchtet Blau, bei gestopptem Programm sind alle Steuerungselemente grau.
@@ -69,5 +70,5 @@ Mit klick auf **Emergency Stop** wird die Maschine sofort gestoppt, allerdings g
 - Passen Sie die Geschwindigkeit an, um die Programmausführung besser nachvollziehen zu können
 - Im Fehlerfall werden die Fehlermeldungen in Rot dargestellt.
 
-![image](https://github.com/user-attachments/assets/77cce434-d2c6-4c21-8472-8c92afb5be4b)
+![image](https://github.com/user-attachments/assets/4b82da86-e2e3-48f4-b767-7888ee854e60)
 
