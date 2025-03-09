@@ -1,5 +1,14 @@
 # Benutzeroberfläche - TMZA
 
+## Navigation
+
+Am unteren Bildschirmrand können Sie zwischen den Bereichen wechseln:
+- Startseite
+- Aktuelles Programm
+- [Einstellungen](https://github.com/jonaboecker/turingmaschine/wiki/Einstellungen)
+- Dokumentation
+Dies Funktioniert auch bei laufendem Programm, dieses wird im Hintergrund weiterhin ausgeführt.
+
 ## Programme Hochladen
 
 **Voraussetzungen**
@@ -23,15 +32,6 @@ Das System prüft automatisch Ihr Programm auf Fehler und zeigt gegebenenfalls F
    - "Start": Führt das Programm aus
    - "Löschen": Entfernt das aktuelle Programm
    - "Herunterladen": Speichert das Programm lokal
-
-## Navigation
-
-Im unteren Bereich der Anwendung finden Sie drei Hauptbereiche:
-- Startseite
-- Aktuelles Programm
-- Dokumentation
-
-Nutzen Sie diese Links zur Navigation zwischen den verschiedenen Funktionen der Turing Maschine.
 
 ## Tipps
 
@@ -62,15 +62,6 @@ _Die Pause-/Stop Funktionalitäten können nur in bestimmten Zuständen der Turi
 
 ### Nothalt
 Mit klick auf **Emergency Stop** wird die Maschine sofort gestoppt, allerdings gleichzeitig auch alle zugehörigen Daten der Programmausführung gelöscht.
-
-### Navigation
-
-Am unteren Bildschirmrand können Sie zwischen den Bereichen wechseln:
-- Startseite
-- Aktuelles Programm
-- [Einstellungen](https://github.com/jonaboecker/turingmaschine/wiki/Einstellungen)
-- Dokumentation
-Dies Funktioniert auch bei laufendem Programm, dieses wird im Hintergrund weiterhin ausgeführt.
 
 ### Tipps
 
