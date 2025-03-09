@@ -68,6 +68,7 @@ Mit klick auf **Emergency Stop** wird die Maschine sofort gestoppt, allerdings g
 Am unteren Bildschirmrand können Sie zwischen den Bereichen wechseln:
 - Startseite
 - Aktuelles Programm
+- [Einstellungen](https://github.com/jonaboecker/turingmaschine/wiki/Einstellungen)
 - Dokumentation
 Dies Funktioniert auch bei laufendem Programm, dieses wird im Hintergrund weiterhin ausgeführt.
 
