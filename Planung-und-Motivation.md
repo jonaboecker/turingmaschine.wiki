@@ -25,13 +25,11 @@ Der ursprüngliche Plan bestand aus zwei getrennten Einheiten zur Steuerung der 
 - Nutzung eines Kupferbands zur **Widerstandsmessung**, um zu bestimmen, auf welcher LED sich der Roboter befindet
 
 ### Zusammenbau auf einer Platte
-- Alle Komponenten werden auf einer gemeinsamen Platte montiert, um eine **stabile und kompakte Bauweise** zu gewährleisten.
-- Mit einer Kabelverbindung wird der Roboter mit Strom versorgt.
 
 ### Stromversorgung per Netzteil
 - **Hauptverbraucher:** **LED-Band (24V)** mit dem größten Leistungsbedarf
 - **Stepper:** Wird über einen **geeigneten Spannungswandler** mit den jeweiligen Spannungen versorgt.
 
 ## Abweichungen
-- Statt Widerstandsmessung wurde eine Tastmatrix implementiert, da diese sicherer ist und der Widerstand des Kupferbandes zu niedrig war.
-- Die Ansteuerung der Steppermotoren erfolgt über ein Arduino statt über den Raspberry Pi, da die Raspberry Pi Pins 5V nicht vertragen, während das Bauteil jedoch 5V liefert.
+- Statt der Widerstandsmessung wurde eine Tastmatrix implementiert, da diese sicherer ist und der Widerstand des Kupferbandes zu niedrig war, um die Abstände akkurat zu messen.
+- Die Ansteuerung der Schrittmotoren erfolgt über einen Arduino statt über den Raspberry Pi, da die Pins des Raspberry Pi keine 5V vertragen, während das Bauteil jedoch 5V liefert.
