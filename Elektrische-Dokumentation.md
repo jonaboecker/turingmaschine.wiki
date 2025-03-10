@@ -106,3 +106,11 @@ Diese Dokumentation beschreibt detailliert den Zusammenbau und Verkabelung der t
 
 ***Die Pins **S0** und **S1** steuern die **Frequenzausgabe** des Sensors, wodurch die Empfindlichkeit der Ausgabe angepasst werden kann:***
 '''*S0=HIGH, S1=HIGH**: **100% Output Frequency (maximale Empfindlichkeit)'''
+
+## Lichtschranke
+
+| Voltage | Arduino |
+|---------------|---------------|
+| +5V | - |
+| Ground 5V | - |
+| OUT | A0 |
