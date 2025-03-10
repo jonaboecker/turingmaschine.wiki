@@ -24,7 +24,7 @@ Der ursprüngliche Plan bestand aus zwei getrennten Einheiten zur Steuerung der 
 - Steuerung eines LED-Bands
 - Nutzung eines Kupferbands zur **Widerstandsmessung**, um zu bestimmen, auf welcher LED sich der Roboter befindet
 
-### Zusammenbau auf einer Platte
+### Zusammenbau auf einer Holzplatte
 
 ### Stromversorgung per Netzteil
 - **Hauptverbraucher:** **LED-Band (24V)** mit dem größten Leistungsbedarf
