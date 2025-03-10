@@ -17,6 +17,7 @@ Der ursprüngliche Plan bestand aus zwei getrennten Einheiten zur Steuerung der 
 - Steuerung von zwei Motoren
 - Display-Ansteuerung
 - Farbsensor-Auswertung
+- Lichtsensor
 
 ### Ein Arduino zur Steuerung des LED-Bands
 
