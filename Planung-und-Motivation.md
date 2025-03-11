@@ -33,4 +33,4 @@ Der ursprüngliche Plan bestand aus zwei getrennten Einheiten zur Steuerung der 
 
 ## Abweichungen
 - Statt der Widerstandsmessung wurde eine Tastmatrix implementiert, da diese sicherer ist und der Widerstand des Kupferbandes zu niedrig war, um die Abstände akkurat zu messen.
-- Die Ansteuerung der Schrittmotoren erfolgt über einen Arduino statt über den Raspberry Pi, da die Pins des Raspberry Pi keine 5V vertragen, während das Bauteil jedoch 5V liefert.
+- Die Ansteuerung der Sensorik erfolgt über einen Arduino statt über den Raspberry Pi, da die Pins des Raspberry Pi keine 5V vertragen, während das Bauteil jedoch 5V liefert und dies mit der Software in Docker kompatibel ist
