@@ -16,6 +16,7 @@ Der Arduino sorgt für die Ansteuerung der Tasterverkabelung über den Expander 
 | +V5         | Netzteil | +V5     | Spannungsversorgung (5V)             |
 
 ### Code
+Der I²C-Expander (MCP23017) empfängt Tastenbefehle und gibt sie an den Arduino weiter. Dieser schaltet daraufhin die LED-Farben der WS2812B-Leiste um.
 📂 [io_band.ino auf GitHub](https://github.com/jonaboecker/turingmaschine/tree/main/arduino/io_band)
 ---
 ## Arduino für Stepper, Lichtsensor und Lichtschranke:
