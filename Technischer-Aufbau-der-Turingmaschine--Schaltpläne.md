@@ -13,6 +13,8 @@ Um die beiden Schrittmotoren und den Lichtsensor im Roboter anzusteuern, werden 
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/roboter_VGA.png)
 
+1. Reihenfolge ist egal. S0 und S1 muss belegt werden 
+
 Damit die Komponenten richtig angeschlossen sind, müssen folgende Verbindungen hergestellt werden:
 - Lichtsensor
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/VGA_Lichtsensor.png)
