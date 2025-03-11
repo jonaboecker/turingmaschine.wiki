@@ -30,9 +30,9 @@ Dieser Arduino ist über eine serielle Schnittstelle verbunden und steuert die S
 | A0          | Lichtschranke |OUT      | Ausgangssignal der Lichtschranke|
 | A1          | Lichtsensor   |S0       | Steuerung für Frequenz-Skalierung |
 | A2          | Lichtsensor   |S1       | Steuerung für Frequenz-Skalierung |
-| A3          | Lichtsensor   |S3       | Auswahl der Fotodioden  |
-| A4          | Lichtsensor   |S2       | Auswahl der Fotodioden  |
-| A5          | Lichtsensor   |OUT      | Frequenzsignal für Farbmessung | 
+| A3          | Lichtsensor   |S2       | Auswahl der Fotodioden  |
+| A4          | Lichtsensor   |OUT      | Frequenzsignal für Farbmessung | 
+| A5          | Lichtsensor   |S3       | Auswahl der Fotodioden  |
 | D2          | Treiber (1)      |STEP     | Schritt-Signal für Schrittmotor |
 | D3          | Treiber (1)      |DIRECTION| Drehrichtung des Motors|
 | D4          | Treiber (1)      |SLEEP    | Energiesparmodus des Treibers|
