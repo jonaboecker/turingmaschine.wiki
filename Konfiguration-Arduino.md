@@ -19,6 +19,8 @@ Der Arduino sorgt für die Ansteuerung der Tasterverkabelung über den Expander 
 
 ---
 ## Arduino für Stepper, Lichtsensor und Lichtschranke:
+Dieser Arduino ist über eine serielle Schnittstelle verbunden und steuert die Sensorik des Roboters darüber. Er regelt die Lichtschranke, den Lichtsensor für die Farberkennung, die Stepper für die Fortbewegung sowie das Drücken der Taster. Der Code sendet eine Antwort zurück und übermittelt diese an das Hauptprogramm.
+
 ### Verkabelung: 
 | Arduino | Bauteil | Voltage | Beschreibung |
 |-------------|----------|--------|--------------|
