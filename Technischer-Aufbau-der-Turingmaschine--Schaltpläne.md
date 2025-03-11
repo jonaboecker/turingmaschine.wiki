@@ -48,3 +48,5 @@ Damit sich der Roboter korrekt bewegt, muss der VGA-Stecker zusammengesteckt und
 
 # Arduino für Roboter
 ![Arduino für Stepper, Lichtsensor und Lichtschranke](https://github.com/jonaboecker/turingmaschine/wiki/Konfiguration-Arduino)
+
+# Lichtschranke und Taster
