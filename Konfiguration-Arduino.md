@@ -16,7 +16,7 @@ Der Arduino sorgt für die Ansteuerung der Tasterverkabelung über den Expander 
 | +V5         | Netzteil | +V5     | Spannungsversorgung (5V)             |
 
 ## Code
-![](https://github.com/jonaboecker/turingmaschine/tree/main/arduino/io_band)
+![io_band](https://github.com/jonaboecker/turingmaschine/tree/main/arduino/io_band)
 
 ---
 ## Arduino für Stepper, Lichtsensor und Lichtschranke:
