@@ -1,7 +1,10 @@
 # Konfiguration Arduino
+Die Konfiguration beschreibt die Verkabelung und Funktion der zwei Arduinos, um das Projekt nachvollziehbar zu machen und bei einem möglichen Defekt eine einfache Austauschbarkeit zu gewährleisten.
 
 ---
 ## Arduino für Lichtschranke und Taster
+Der Arduino sorgt für die Ansteuerung der Tasterverkabelung über den Expander sowie des Lichtbandmoduls. Er ist direkt mit dem Netzteil verbunden und wird in der Netzteilbox angebracht.
+
 ### Verkabelung:
 | Arduino     | Bauteil        | Voltage | Beschreibung                         |
 |-------------|----------------|---------|--------------------------------------|
@@ -9,11 +12,13 @@
 | SCL         | Expander       | SCL     | Taktleitung für I2C-Kommunikation    |
 | SCA         | Expander       | SCA     | Datenleitung für I2C-Kommunikation   |
 | GROUND      | Expander       | GROUND  | Masseverbindung des Expanders        | 
-| GROUND      | Stromversorger | GROUND  | Gemeinsame Masse für Stromversorgung |
-| +V5         | Stromversorger | +V5     | Spannungsversorgung (5V)             |
+| GROUND      | Netzteil | GROUND  | Gemeinsame Masse für Stromversorgung |
+| +V5         | Netzteil | +V5     | Spannungsversorgung (5V)             |
+
+## Code
 
 ---
-## Arduino Arduino für Stepper, Lichtsensor und Lichtschranke:
+## Arduino für Stepper, Lichtsensor und Lichtschranke:
 ### Verkabelung: 
 | Arduino | Bauteil | Voltage | Beschreibung |
 |-------------|----------|--------|--------------|
@@ -35,4 +40,6 @@
 | D11         | Treiber (2)      |M3       | Mikrostepping-Einstellung  |
 | D12         | Treiber (2)      |M2       | Mikrostepping-Einstellung |
 | D13         | Treiber (2)      |M1       | Mikrostepping-Einstellung |
-| GROUND      | Stromversorger   |GROUND   | Erdung |
+| GROUND      | Netzteil   |GROUND   | Masseverbindung |
+
+## Code
