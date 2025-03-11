@@ -45,3 +45,4 @@ Dieser Arduino ist über eine serielle Schnittstelle verbunden und steuert die S
 | GROUND      | Netzteil   |GROUND   | Masseverbindung |
 
 ### Code
+📂 [sensorik_UART.ino auf GitHub]https://github.com/jonaboecker/turingmaschine/blob/main/arduino/steppermotor_example/sensorik_UART.ino
