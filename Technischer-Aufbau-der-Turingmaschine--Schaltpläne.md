@@ -5,7 +5,6 @@
 
 ## Rasberry
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/raspberry/assets/raspberry-pi-gpio.jpg?raw=true)
-Quelle: [Elektronik Kompendium - Lichtschranke am Raspberry Pi](https://www.elektronik-kompendium.de/sites/raspberry-pi/1907101.htm)
 
 ## Stromversorgung Rasberry
 
