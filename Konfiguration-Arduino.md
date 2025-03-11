@@ -5,7 +5,7 @@ Die Konfiguration beschreibt die Verkabelung und Funktion der zwei Arduinos, um 
 ## Arduino für Lichtschranke und Taster
 Der Arduino sorgt für die Ansteuerung der Tasterverkabelung über den Expander sowie des Lichtbandmoduls. Er ist direkt mit dem Netzteil verbunden und wird in der Netzteilbox angebracht.
 
-### Verkabelung:
+### Verkabelung
 | Arduino     | Bauteil        | Voltage | Beschreibung                         |
 |-------------|----------------|---------|--------------------------------------|
 | D4          | Lichtmodul     |         | Steuerung des Lichtbandes            |
