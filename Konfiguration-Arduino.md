@@ -45,13 +45,15 @@ Dieser Arduino ist über eine serielle Schnittstelle verbunden und steuert die S
 | GROUND      | Netzteil   |GROUND   | Masseverbindung |
 
 ### Code
-Der Arduino empfängt Befehle über die serielle Schnittstelle von Rasberry PI [hardware_control.py](https://github.com/jonaboecker/turingmaschine/blob/main/raspberry/hardware_control.py), verarbeitet diese und sendet eine Antwort zurück. Verfügbare Befehle sind 
- - MOVE (Motor bewegen)
- - TOGGLE (Tastendruck simulieren), 
- - LIGHT (Lichtschranke auslesen), 
- - COLOR (Farbmessung),
- - SETUP (Initialisierung),
- - CLEANUP (Motoren in den Ruhemodus versetzen)
+Der Arduino empfängt Befehle über die serielle Schnittstelle vom Raspberry Pi, die in der Datei [hardware_control.py](https://github.com/jonaboecker/turingmaschine/blob/main/raspberry/hardware_control.py) verarbeitet werden. Anschließend führt der Arduino die entsprechenden Aktionen aus und sendet eine Antwort zurück.
+
+Verfügbare Befehle:
+    MOVE – Bewegt den Schrittmotor in eine bestimmte Richtung mit festgelegten Parametern.
+    TOGGLE – Simuliert einen Tastendruck durch Bewegung des Arm-Motors.
+    LIGHT – Liest die Lichtschranke aus und gibt zurück, ob ein Objekt erkannt wurde.
+    COLOR – Misst die Farbe mit dem TCS3200-Sensor und bestimmt, ob das Objekt rot, blau oder farblos ist.
+    SETUP – Initialisiert die Motoren, Sensoren und versetzt die Hardware in den Betriebsmodus.
+    CLEANUP – Deaktiviert die Motoren und versetzt sie in den Ruhemodus.
 
 📂 [sensorik_UART.ino auf GitHub](https://github.com/jonaboecker/turingmaschine/blob/main/arduino/steppermotor_example/sensorik_UART.ino)
 ---
