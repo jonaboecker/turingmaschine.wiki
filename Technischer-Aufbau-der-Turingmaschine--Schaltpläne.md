@@ -11,7 +11,7 @@
 
 Um die beiden Schrittmotoren und den Lichtsensor im Roboter anzusteuern, werden sie über eine Kabelkette mit Strom und Signalen versorgt.
 
-![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/roboter_VGA.png)
+[](https://github.com/jonaboecker/turingmaschine/blob/main/assets/roboter_VGA.png)
 
 Damit die Komponenten richtig angeschlossen sind, müssen folgende Verbindungen hergestellt werden:
 
