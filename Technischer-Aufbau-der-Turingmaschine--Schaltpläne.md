@@ -1,5 +1,4 @@
-# Technischer Aufbau der Turingmaschine
-
+# Verkabelung: Technischer Aufbau der Turingmaschine
 ## Netzteil
 - Grund
 
