@@ -1,4 +1,8 @@
-### Pinbelegung Arduino:
+# Konfiguration Arduino
+
+---
+## Arduino für Lichtschranke und Taster
+### Verkabelung:
 | Arduino     | Bauteil        | Voltage | Beschreibung                         |
 |-------------|----------------|---------|--------------------------------------|
 | D4          | Lichtmodul     |         | Steuerung des Lichtbandes            |
@@ -8,7 +12,9 @@
 | GROUND      | Stromversorger | GROUND  | Gemeinsame Masse für Stromversorgung |
 | +V5         | Stromversorger | +V5     | Spannungsversorgung (5V)             |
 
-### Pinbelegung Arduino (serial):
+---
+## Arduino Arduino für Stepper, Lichtsensor und Lichtschranke:
+### Verkabelung: 
 | Arduino | Bauteil | Voltage | Beschreibung |
 |-------------|----------|--------|--------------|
 | A0          | Lichtschranke |OUT      | Ausgangssignal der Lichtschranke|
