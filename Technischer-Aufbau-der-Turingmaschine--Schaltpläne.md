@@ -7,8 +7,10 @@
 
 ## Display 
 
-## Sensorik
 ## Roboter
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/roboter_VGA.png)
+
+## Sensorik
 
 
 ### Arduino Lichtband und Taster
