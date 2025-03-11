@@ -26,11 +26,11 @@ Um die beiden Schrittmotoren und den Lichtsensor im Roboter anzusteuern, werden 
 
 Damit die Komponenten richtig angeschlossen sind, müssen folgende Verbindungen hergestellt werden:
 
-#### Lichtsensor:
+#### Lichtsensor
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/VGA_Lichtsensor.png)
 1. Reihenfolge egal S0 und S1 muss angeschlossen sein
 
-- Schrittmotoren
+#### Schrittmotoren
 
 
 Damit sich der Roboter korrekt bewegt, muss der VGA-Stecker zusammengesteckt und die herausführenden Kabel richtig angeschlossen werden.
