@@ -1,1 +1,32 @@
-_Eines schönen fernen Tages wird hier eine ganz tolle Doku stehen_
+### Pinbelegung Arduino:
+| Arduino     | Bauteil        | Voltage | Beschreibung                         |
+|-------------|----------------|---------|--------------------------------------|
+| D4          | Lichtmodul     |         | Steuerung des Lichtbandes            |
+| SCL         | Expander       | SCL     | Taktleitung für I2C-Kommunikation    |
+| SCA         | Expander       | SCA     | Datenleitung für I2C-Kommunikation   |
+| GROUND      | Expander       | GROUND  | Masseverbindung des Expanders        | 
+| GROUND      | Stromversorger | GROUND  | Gemeinsame Masse für Stromversorgung |
+| +V5         | Stromversorger | +V5     | Spannungsversorgung (5V)             |
+
+### Pinbelegung Arduino (serial):
+| Arduino | Bauteil | Voltage | Beschreibung |
+|-------------|----------|--------|--------------|
+| A0          | Lichtschranke |OUT      | Ausgangssignal der Lichtschranke|
+| A1          | Lichtsensor   |S0       | Steuerung für Frequenz-Skalierung |
+| A2          | Lichtsensor   |S1       | Steuerung für Frequenz-Skalierung |
+| A3          | Lichtsensor   |S3       | Auswahl der Fotodioden  |
+| A4          | Lichtsensor   |S2       | Auswahl der Fotodioden  |
+| A5          | Lichtsensor   |OUT      | Frequenzsignal für Farbmessung | 
+| D2          | Treiber (1)      |STEP     | Schritt-Signal für Schrittmotor |
+| D3          | Treiber (1)      |DIRECTION| Drehrichtung des Motors|
+| D4          | Treiber (1)      |SLEEP    | Energiesparmodus des Treibers|
+| D5          | Treiber (1)      |M3       | Mikrostepping-Einstellung  |
+| D6          | Treiber (1)      |M2       | Mikrostepping-Einstellung |
+| D7          | Treiber (1)      |M1       | Mikrostepping-Einstellung |
+| D8          | Treiber (2)      |STEP     | Schritt-Signal für Schrittmotor |
+| D9          | Treiber (2)      |DIRECTION| Drehrichtung des Motors|
+| D10         | Treiber (2)      |SLEEP    | Energiesparmodus des Treibers|
+| D11         | Treiber (2)      |M3       | Mikrostepping-Einstellung  |
+| D12         | Treiber (2)      |M2       | Mikrostepping-Einstellung |
+| D13         | Treiber (2)      |M1       | Mikrostepping-Einstellung |
+| GROUND      | Stromversorger   |GROUND   | Erdung |
