@@ -95,9 +95,9 @@ Diese Dokumentation beschreibt detailliert den Zusammenbau und Verkabelung der t
 | Ground        | -                | Masse |
 | S0            | A1  | Steuerung für Frequenz-Skalierung |
 | S1            | A2  | Steuerung für Frequenz-Skalierung |
-| S2            | A4   | Auswahl der Fotodioden (Rot, Grün, Blau) |
-| S3            | A3  | Auswahl der Fotodioden (Rot, Grün, Blau) |
-| OUT           | A5  | PWM-Ausgang (Frequenzsignal für Farbmessung) |
+| S2            | A3   | Auswahl der Fotodioden (Rot, Grün, Blau) |
+| S3            | A5  | Auswahl der Fotodioden (Rot, Grün, Blau) |
+| OUT           | A4  | PWM-Ausgang (Frequenzsignal für Farbmessung) |
 
 ***Pins S2 und S3 steuern den Sensor auf einen der Farbkanäle:***
 '''Rot: S2=LOW, S3=LOW'''
