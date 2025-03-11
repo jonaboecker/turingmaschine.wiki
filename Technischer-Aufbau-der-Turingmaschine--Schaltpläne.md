@@ -8,20 +8,23 @@
 ## Display 
 
 ## Roboter
-Um die zwei Stepper und den Lichtsensor auf den Roboter ansteuern zu können werden sie über eine Kabelkette versort
+
+Um die beiden Schrittmotoren und den Lichtsensor im Roboter anzusteuern, werden sie über eine Kabelkette mit Strom und Signalen versorgt.
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/roboter_VGA.png)
 
+Damit die Komponenten richtig angeschlossen sind, müssen folgende Verbindungen hergestellt werden:
+- Lichtsensor
+- Schrittmotoren
 
-![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/roboter_VGA_cable_chain.png)
-
-
-- Stecker zusammenstecken
+Damit sich der Roboter korrekt bewegt, muss der VGA-Stecker zusammengesteckt und die herausführenden Kabel richtig angeschlossen werden.
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/cabel_chain_output_cabel.png)
 
-
-Die Kabel für den lichtsensor und die Stepper werden mit den arduino verbunden und der ground(schwarzes Kabel) und der VCC (rotes Kabel) des Lichtsensors mit den Netzteil
+1. Rot (-5V) und Schwarz (Ground) direkt an das Netzteil anschließen.
+2. Direkt mit dem Arduino verbinden (Pins A0 bis A5).
+3. Mit dem ersten Treibermodul verbinden.
+4. Mit dem zweiten Treibermodul verbinden.
 
 ## Sensorik
 
