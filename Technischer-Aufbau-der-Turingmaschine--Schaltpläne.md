@@ -38,13 +38,19 @@ Damit sich der Roboter korrekt bewegt, muss der VGA-Stecker zusammengesteckt und
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/cabel_chain_output_cabel.png)
 
 1. Rot (-5V) und Schwarz (Ground) direkt an das Netzteil anschließen.
-2. Direkt mit dem Arduino verbinden (Pins A0 bis A5).
-3. Mit dem ersten Treibermodul verbinden.
+2. Direkt mit dem Arduino verbinden (Pins A1 bis A5).
+3. Mit dem ersten Treibermodul verbinden. (Kabelbinder gehört Kabelbinder Steppermotor)
 4. Mit dem zweiten Treibermodul verbinden.
 
 # Treibermodul
 
 # Arduino für Roboter
+Verkabelung:
+- Motorstepper (D2 bis D7) 
+- Armstepper (D8 bis D13)
+- Lichtschranke (A0)
+- Lichtsensor (A1 bis A5)
+
 ![Arduino für Stepper, Lichtsensor und Lichtschranke](https://github.com/jonaboecker/turingmaschine/wiki/Konfiguration-Arduino)
 
 # Lichtschranke und Taster
