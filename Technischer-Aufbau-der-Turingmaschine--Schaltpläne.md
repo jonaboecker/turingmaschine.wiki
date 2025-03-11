@@ -4,8 +4,21 @@
 - Grund
 
 ## Rasberry
+![](https://github.com/jonaboecker/turingmaschine/blob/main/raspberry/assets/raspberry-pi-gpio.jpg?raw=true)
+Quelle: [Elektronik Kompendium - Lichtschranke am Raspberry Pi](https://www.elektronik-kompendium.de/sites/raspberry-pi/1907101.htm)
+
+## Stromversorgung Rasberry
+
+| **Netzteil** | **Raspberry Pi Pin** |                                     
+|------------------------|--------------------|
+| **VCC**                | Pin 2 (5V)         |                             
+| **VCC**                | Pin 4 (5V)         |                                    
+| **GROUND**             | Pin 6 (GROUND)     |                   
+| **GROUND**             | Pin 9 (GROUND)     | 
+
 
 ## Display 
+
 
 ## Roboter
 
