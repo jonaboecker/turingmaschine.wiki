@@ -13,7 +13,7 @@ Anmerkung
 ## Rasberry
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/raspberry/assets/raspberry-pi-gpio.jpg?raw=true)
 
-## Stromversorgung Rasberry
+### Stromversorgung Rasberry
 
 | **Netzteil** | **Raspberry Pi Pin** |                                     
 |------------------------|--------------------|
@@ -52,7 +52,8 @@ Damit sich der Roboter korrekt bewegt, muss der VGA-Stecker zusammengesteckt und
 # Treibermodul
 
 # Arduino für Roboter
-Verkabelung:
+
+#### Verkabelung
 - Motorstepper (D2 bis D7) 
 - Armstepper (D8 bis D13)
 - Lichtschranke (A0)
