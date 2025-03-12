@@ -24,6 +24,8 @@ Anmerkung
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Stromversorgung_Rasberry_und_Display.png)
 
+Um eine Stabile Stromversorgung zu gewährleisten wird vom Rasberry vom Netzteil zwei mal mit 5V und Ground
+
 ⚫ Schwarzes Kabel
 🔴 Rotes Kabel
 
