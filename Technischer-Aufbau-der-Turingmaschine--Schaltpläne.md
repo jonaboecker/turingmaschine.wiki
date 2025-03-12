@@ -67,7 +67,7 @@ Damit sich der Roboter korrekt bewegt, muss der VGA-Stecker zusammengesteckt und
 Es gibt zwei Treiber-Module mit zwei passenden Kabeln dazu. Diese Kabel muss eine Seite an den Arduino die andere an das Treibermodul
 
 
-![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Treiber_cabel.png)
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Treiber_Kabel.png)
 
 
 Die Stecker, die aus der Kabelkette kommen (3. und 4.), müssen mit den "Metallteilen" vom Treiber weg angesteckt werden.
@@ -76,7 +76,7 @@ Die Stecker, die aus der Kabelkette kommen (3. und 4.), müssen mit den "Metallt
 
 An das Treibermodul muss die seiten angeschlossen werden welche einen leeren Steckplatz hat beim Kabel oder einfach rotes Kabel außen
 
-![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Treiber_PIN.png)
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Treiber_Pin.png)
 
 Das Rote und Schwarze Kabel das von Treibermodul weg geht wird mit den Netztteil verbunden.
 
