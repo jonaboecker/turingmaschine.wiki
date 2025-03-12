@@ -74,7 +74,7 @@ Die Stecker, die aus der Kabelkette kommen (3. und 4.), müssen mit den "Metallt
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Treiber_cabel_chain.png)
 
-An das Treibermodul muss die seiten angeschlossen werden welche einen leeren Steckplatz hat beim Kabel oder einfach rotes Kabel außen
+An das Treibermodul muss die seiten angeschlossen werden welche einen leeren Steckplatz hat beim Kabel und das rotes Kabel soll nach außen.
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Treiber_Pin.png)
 
