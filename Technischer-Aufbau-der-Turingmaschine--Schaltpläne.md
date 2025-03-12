@@ -8,7 +8,7 @@ Anmerkung
 
 - Das Netzteil muss mit einem Kaltgerätestecker eingesteckt werden
 
-[](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Netzteil_5V_Ground.png)
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Netzteil_5V_Ground.png)
 
 ## Rasberry
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/raspberry/assets/raspberry-pi-gpio.jpg?raw=true)
@@ -22,7 +22,10 @@ Anmerkung
 | **GROUND**             | Pin 6 (GROUND)     |                   
 | **GROUND**             | Pin 9 (GROUND)     | 
 
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Stromverstorgung_Rasberry_und_Display.png)
+
 ## Display 
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Display_Anschluss.png)
 
 
 ## Roboter
@@ -38,7 +41,10 @@ Damit die Komponenten richtig angeschlossen sind, müssen folgende Verbindungen 
 1. Reihenfolge egal S0 und S1 muss angeschlossen sein
 
 #### Schrittmotoren
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Steppermotoren_Anschluss.png)
 
+1. 🔵 Steppermotor mit Kabelbinder
+2. 🟢 Steppermotor Kabel ohne Kabelbinder
 
 Damit sich der Roboter korrekt bewegt, muss der VGA-Stecker zusammengesteckt und die herausführenden Kabel richtig angeschlossen werden.
 
@@ -46,8 +52,8 @@ Damit sich der Roboter korrekt bewegt, muss der VGA-Stecker zusammengesteckt und
 
 1. Rot (-5V) und Schwarz (Ground) direkt an das Netzteil anschließen.
 2. Direkt mit dem Arduino verbinden (Pins A1 bis A5).
-3. Mit dem ersten Treibermodul verbinden. (Kabelbinder gehört Kabelbinder Steppermotor)
-4. Mit dem zweiten Treibermodul verbinden.
+3. 🔵 Mit dem ersten Treibermodul verbinden. (Kabelbinder gehört Kabelbinder Steppermotor)
+4. 🟢 Mit dem zweiten Treibermodul verbinden.
 
 # Treibermodul
 
