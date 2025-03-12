@@ -24,7 +24,7 @@ Anmerkung
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Stromversorgung_Rasberry_und_Display.png)
 
-Um eine Stabile Stromversorgung zu gewährleisten wird vom Rasberry vom Netzteil zwei mal mit 5V und Ground
+Um eine stabile Stromversorgung zu gewährleisten wird vom Rasberry vom Netzteil zwei mal mit 5V und Ground
 
 ⚫ Schwarzes Kabel
 🔴 Rotes Kabel
@@ -35,8 +35,11 @@ Um eine Stabile Stromversorgung zu gewährleisten wird vom Rasberry vom Netzteil
 4. Stomversorgung Display
 
 ## Display 
+Der Anschluss der im Bild davor gezeigt wird (4.) wird das Schwarze Kabel (Ground) mit der 1. verbunden und das rote Kabel mit der 2.
+
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Display_Anschluss.png)
 
+Für die Bildübertragung wird ein DSI-Kabel mit den Rasberry und den Bildschrim verbunden.
 
 ## Roboter
 
