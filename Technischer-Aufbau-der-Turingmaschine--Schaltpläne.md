@@ -58,6 +58,6 @@ Verkabelung:
 - Lichtschranke (A0)
 - Lichtsensor (A1 bis A5)
 
-![Arduino für Stepper, Lichtsensor und Lichtschranke](https://github.com/jonaboecker/turingmaschine/wiki/Konfiguration-Arduino)
+[Konfiguration Arduino](Konfiguration-Arduino)
 
 # Lichtschranke und Taster
