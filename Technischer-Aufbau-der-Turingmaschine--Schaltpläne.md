@@ -1,6 +1,10 @@
 # Verkabelung: Technischer Aufbau der Turingmaschine
 ## Netzteil
-- Grund
+- Das Netzteil stellt die 5V- und Ground-Versorgung bereit und versorgt sämtliche Komponenten – vom Raspberry Pi bis hin zu weiteren Bauteilen – mit Strom.
+- <span style="color:red;">Rot</span> = +5V, <span style="color:black;">Schwarz</span> = Ground
+- Das Netzteil muss mit einem Kaltgerätestecker eingesteckt werden
+
+[](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Netzteil_%V_Ground.png)
 
 ## Rasberry
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/raspberry/assets/raspberry-pi-gpio.jpg?raw=true)
