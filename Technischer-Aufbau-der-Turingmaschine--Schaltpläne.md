@@ -86,5 +86,5 @@ Nachschauen unter
 
 ### Arduino - LED-Modul und Tastermatrix
 Genauers unter
-[Konfiguration Arduino - Arduino für Stepper, Lichtsensor und Lichtschranke](Konfiguration-Arduino)
+[Konfiguration Arduino - Arduino für Lichtschranke und Taster](Konfiguration-Arduino)
  
