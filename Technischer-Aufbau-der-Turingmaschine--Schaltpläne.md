@@ -105,7 +105,7 @@ Genaueres unter
 
 ## Arduino und Rapberry (UART)
 
-![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/UART.jpg?raw=true)
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/UART.png?raw=true)
 
 Der Arduino und der Raspberry Pi werden über ein USB-zu-Serial (UART)-Kabel verbunden. Dieses Kabel ermöglicht die serielle Kommunikation zwischen beiden Geräten.
 
