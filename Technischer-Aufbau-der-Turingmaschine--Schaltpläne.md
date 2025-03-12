@@ -24,6 +24,11 @@ Anmerkung
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Stromversorgung_Rasberry_und_Display.png)
 
+1. PIN 4 und PIN 6
+2. PIN 9
+3. PIN 2
+4. Stomversorgung Display
+
 ## Display 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Display_Anschluss.png)
 
