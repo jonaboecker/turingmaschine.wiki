@@ -80,7 +80,8 @@ Genauers unter
 
 #### LED - Modul
 
-Nachschauen unter [Elektrische Dokumentation - LED-Modul](Elektrische Dokumentation)
+Nachschauen unter 
+[Elektrische Dokumentation - LED-Modul](Elektrische-Dokumentation)
 
 ### Arduino - LED-Modul und Tastermatrix
  
