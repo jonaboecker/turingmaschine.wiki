@@ -103,7 +103,7 @@ Wichtig: Arduino muss noch mit den Ground des Netzteilsverbunden werden!!!
 Genaueres unter
 [Konfiguration Arduino - Arduino für Stepper, Lichtsensor und Lichtschranke](Konfiguration-Arduino)
 
-## Arduino und Rapberry (UART)
+## Arduino und Rapsberry (UART)
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/UART.png?raw=true)
 
