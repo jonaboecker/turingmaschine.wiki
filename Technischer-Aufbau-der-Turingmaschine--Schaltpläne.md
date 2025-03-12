@@ -98,6 +98,10 @@ Das Rote und Schwarze Kabel wird wieder mit den Netzteil verbunden und das blaue
 - Lichtsensor(A1 bis A5)
   - Hilfestellung: weißes Kabel auf A1
 
+Wichtig: Arduino muss noch mit den Ground des Netzteilsverbunden werden!!!
+
+## Arduino und Rasberry (UART)
+
 Genaueres unter
 [Konfiguration Arduino - Arduino für Stepper, Lichtsensor und Lichtschranke](Konfiguration-Arduino)
 
