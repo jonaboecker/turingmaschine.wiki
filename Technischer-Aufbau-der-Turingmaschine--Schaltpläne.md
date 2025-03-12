@@ -35,7 +35,8 @@ Um eine stabile Stromversorgung zu gewährleisten wird vom Rasberry vom Netzteil
 4. Stomversorgung Display
 
 ## Display 
-Der Anschluss der im Bild davor gezeigt wird (4.) wird das Schwarze Kabel (Ground) mit der 1. verbunden und das rote Kabel mit der 2.
+Der Anschluss, der im vorherigen Bild (4.) gezeigt wird, wird mit dem Display verbunden. Das schwarzen Kabel (Ground)wird mit der 1 und das rote Kabel wird mit der 2 verbunden.
+
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Display_Anschluss.png)
 
