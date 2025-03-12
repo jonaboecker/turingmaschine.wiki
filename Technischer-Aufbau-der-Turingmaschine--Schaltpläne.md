@@ -72,7 +72,7 @@ Damit sich der Roboter korrekt bewegt, muss der VGA-Stecker zusammengesteckt und
 - Lichtschranke (A0)
 - Lichtsensor (A1 bis A5)
 
-Genauers unter
+Genaueres unter
 [Konfiguration Arduino - Arduino für Stepper, Lichtsensor und Lichtschranke](Konfiguration-Arduino)
 
 # Lichtschranke und Taster
@@ -87,6 +87,6 @@ Nachschauen unter
 ## Expander
 
 ### Arduino - LED-Modul und Tastermatrix
-Genauers unter
+Genaueres unter
 [Konfiguration Arduino - Arduino für Lichtschranke und Taster](Konfiguration-Arduino)
  
