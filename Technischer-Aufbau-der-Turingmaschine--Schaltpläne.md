@@ -100,10 +100,14 @@ Das Rote und Schwarze Kabel wird wieder mit den Netzteil verbunden und das blaue
 
 Wichtig: Arduino muss noch mit den Ground des Netzteilsverbunden werden!!!
 
-## Arduino und Rasberry (UART)
-
 Genaueres unter
 [Konfiguration Arduino - Arduino für Stepper, Lichtsensor und Lichtschranke](Konfiguration-Arduino)
+
+## Arduino und Rapberry (UART)
+
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/UART.jpg?raw=true)
+
+Der Arduino und der Raspberry Pi werden über ein USB-zu-Serial (UART)-Kabel verbunden. Dieses Kabel ermöglicht die serielle Kommunikation zwischen beiden Geräten.
 
 # LED-Band und Taster
 
