@@ -8,7 +8,7 @@ Der Arduino sorgt für die Ansteuerung der Tasterverkabelung über den Expander 
 ### Verkabelung
 | Arduino     | Bauteil        | Voltage | Beschreibung                         |
 |-------------|----------------|---------|--------------------------------------|
-| D4          | Lichtmodul     | [sieht Elektrische Doku](https://github.com/jonaboecker/turingmaschine/wiki/Elektrische-Dokumentation)      | Steuerung des Lichtbandes            |
+| D4          | Lichtmodul     | [sieht Elektrische Doku - LED-Modul](https://github.com/jonaboecker/turingmaschine/wiki/Elektrische-Dokumentation)      | Steuerung des Lichtbandes            |
 | SCL         | Expander       | SCL     | Taktleitung für I2C-Kommunikation    |
 | SCA         | Expander       | SCA     | Datenleitung für I2C-Kommunikation   |
 | GROUND      | Expander       | GROUND  | Masseverbindung des Expanders        | 
