@@ -90,7 +90,7 @@ Das Rote und Schwarze Kabel das von Treibermodul weg geht wird mit den Netztteil
 Genaueres unter
 [Konfiguration Arduino - Arduino für Stepper, Lichtsensor und Lichtschranke](Konfiguration-Arduino)
 
-# Lichtschranke und Taster
+# LED-Band und Taster
 
 ## LED - Modul
 
