@@ -63,10 +63,9 @@ Damit sich der Roboter korrekt bewegt, muss der VGA-Stecker zusammengesteckt und
 3. 🔵 Mit dem ersten Treibermodul verbinden. (Kabelbinder gehört Kabelbinder Steppermotor)
 4. 🟢 Mit dem zweiten Treibermodul verbinden.
 
-# Treibermodul
+## Treibermodul
 
-# Arduino für Roboter
-
+## Arduino für Roboter
 #### Verkabelung
 - Motorstepper (D2 bis D7) 
 - Armstepper (D8 bis D13)
@@ -78,10 +77,14 @@ Genauers unter
 
 # Lichtschranke und Taster
 
-#### LED - Modul
+## LED - Modul
 
 Nachschauen unter 
 [Elektrische Dokumentation - LED-Modul](Elektrische-Dokumentation)
 
+## Expander
+
 ### Arduino - LED-Modul und Tastermatrix
+Genauers unter
+[Konfiguration Arduino - Arduino für Stepper, Lichtsensor und Lichtschranke](Konfiguration-Arduino)
  
