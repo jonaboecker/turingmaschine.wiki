@@ -79,6 +79,8 @@ Genauers unter
 
 ## LED - Modul
 
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/RGB_LED_Voltage_supply_module.jpg?raw=true)
+
 Nachschauen unter 
 [Elektrische Dokumentation - LED-Modul](Elektrische-Dokumentation)
 
