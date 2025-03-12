@@ -78,6 +78,8 @@ An das Treibermodul muss die seiten angeschlossen werden welche einen leeren Ste
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Treiber_PIN.png)
 
+Das Rote und Schwarze Kabel das von Treibermodul weg geht wird mit den Netztteil verbunden.
+
 ## Arduino für Roboter
 #### Verkabelung
 - Motorstepper (D2 bis D7) 
