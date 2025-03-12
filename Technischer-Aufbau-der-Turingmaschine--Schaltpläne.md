@@ -37,7 +37,6 @@ Um eine stabile Stromversorgung zu gewährleisten wird vom Rasberry vom Netzteil
 ## Display 
 Der Anschluss, der im vorherigen Bild (4.) gezeigt wird, wird mit dem Display verbunden. Das schwarzen Kabel (Ground)wird mit der 1 und das rote Kabel wird mit der 2 verbunden.
 
-
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Display_Anschluss.png)
 
 Für die Bildübertragung wird ein DSI-Kabel mit den Rasberry und den Bildschrim verbunden.
@@ -86,6 +85,8 @@ Das Rote und Schwarze Kabel das von Treibermodul weg geht wird mit den Netztteil
 
 ## Lichtschranke
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Lichtschranke.png)
+
+Das Rote und Schwarze Kabel wird wieder mit den Netzteil verbunden und das blaue Kabel geht zum Arduino.
 
 ## Arduino für Roboter
 #### Verkabelung
