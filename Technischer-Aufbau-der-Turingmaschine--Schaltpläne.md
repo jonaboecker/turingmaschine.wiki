@@ -102,8 +102,12 @@ Genaueres unter
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/RGB_LED_Voltage_supply_module.jpg?raw=true)
 
-Nachschauen unter 
-[Elektrische Dokumentation - LED-Modul](Elektrische-Dokumentation)
+| Arduino | Lichtmodul |
+|---------------|---------------|
+| +5V | 1 |
+| Ground 5V | 2 |
+| Arduino GROUND | 3 |
+| Arduino D4 | 4 |
 
 ## Expander
 
