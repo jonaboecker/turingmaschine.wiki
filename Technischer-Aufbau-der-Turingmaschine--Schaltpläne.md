@@ -22,8 +22,7 @@ Anmerkung
 | **GROUND**             | Pin 6 (GROUND)     |                   
 | **GROUND**             | Pin 9 (GROUND)     | 
 
-![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/
-Stromversorgung_Rasberry_und_Display.png)
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Stromversorgung_Rasberry_und_Display.png)
 
 ## Display 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Display_Anschluss.png)
