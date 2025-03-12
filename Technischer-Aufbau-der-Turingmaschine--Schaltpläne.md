@@ -92,10 +92,11 @@ Das Rote und Schwarze Kabel das von Treibermodul weg geht wird mit den Netztteil
 - Motorstepper (D2 bis D7) 
   - Hilfestellung: rotes Kabel auf D2
 - Armstepper (D8 bis D13)
- - Hilfestellung: rotes Kabel auf D8
+  - Hilfestellung: rotes Kabel auf D8
 - Lichtschranke (A0)
 - Lichtsensor(A1 bis A5)
   - Hilfestellung: weißes Kabel auf A1
+
 Genaueres unter
 [Konfiguration Arduino - Arduino für Stepper, Lichtsensor und Lichtschranke](Konfiguration-Arduino)
 
