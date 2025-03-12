@@ -1,4 +1,4 @@
-# Verkabelung: Technischer Aufbau der Turingmaschine
+# Technischer Aufbau der Turingmaschine
 ## Netzteil
 - Das Netzteil stellt die 5V- und Ground-Versorgung bereit und versorgt sämtliche Komponenten – vom Raspberry Pi bis hin zu weiteren Bauteilen – mit Strom.
 
