@@ -114,3 +114,43 @@ Diese Dokumentation beschreibt detailliert den Zusammenbau und Verkabelung der t
 | +5V | - |
 | Ground 5V | - |
 | OUT | A0 |
+
+
+
+
+
+Beispielschaltplan mit 4 Tastern:
+
+![1](https://github.com/user-attachments/assets/eb968e1d-9e38-4029-9ca0-2e6dde380633)
+
+Schaltbeispiel:
+
+![2](https://github.com/user-attachments/assets/8d35a4c9-3d86-4c13-85a6-5115bddc9e99)
+![3](https://github.com/user-attachments/assets/48531432-f194-4b90-a829-2b60dc172b09)
+
+# I/O-Expander-Platine
+![IMG-20250312-WA0007](https://github.com/user-attachments/assets/b0ac95f7-a2dc-4107-98c4-e6d6dde290b5)
+
+Blau: B-Eingänge,
+rot: A-Eingänge,
+Grün: SDA,
+Weiß: SCL,
+rot(lang): Spannungsversorgung I/O-Expander
+schwarz(lang): Masse I/O-Expander
+
+![12](https://github.com/user-attachments/assets/e6871438-c234-45c8-a8b6-93e364199341)
+
+
+Rot: Anschluss Taster Platine
+
+#Taster platine
+![20250309_154536](https://github.com/user-attachments/assets/cf609a08-d4b3-40cc-98cd-fccca7d91b86)
+
+Blau: B-Eingänge,
+Schwarz&weiß: taster Anschluss
+
+![13](https://github.com/user-attachments/assets/97c3e276-003e-42db-9f89-9de24118693c)
+
+Blau: B-Eingänge,
+Gelb: A-Eingänge,
+Rot: Tasteranschluss
