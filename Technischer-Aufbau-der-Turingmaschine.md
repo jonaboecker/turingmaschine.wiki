@@ -109,9 +109,9 @@ Genaueres unter
 
 Der Arduino und der Raspberry Pi werden über ein USB-zu-Serial (UART)-Kabel verbunden. Dieses Kabel ermöglicht die serielle Kommunikation zwischen beiden Geräten.
 
-# LED-Band und Taster
+## LED-Band und Taster
 
-## LED - Modul
+### LED - Modul
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/RGB_LED_Voltage_supply_module.jpg?raw=true)
 
@@ -122,7 +122,7 @@ Der Arduino und der Raspberry Pi werden über ein USB-zu-Serial (UART)-Kabel ver
 | Arduino GROUND | 3 |
 | Arduino D4 | 4 |
 
-## Tastermatrix
+### Tastermatrix
 
 1. Schließt 5V an den PIN vom Netzteil
 2. Verbinde die 2 außersten PINs miteinander um alle anderen Taster mit 5V zu versorgen
@@ -135,7 +135,7 @@ Der Arduino und der Raspberry Pi werden über ein USB-zu-Serial (UART)-Kabel ver
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Tastermatrix_h.png)
 
-### Arduino - LED-Modul und Tastermatrix
+#### Arduino - LED-Modul und Tastermatrix
 Genaueres unter
 [Konfiguration Arduino - Arduino für Lichtschranke und Taster](Konfiguration-Arduino)
  
