@@ -127,7 +127,7 @@ Der Arduino und der Raspberry Pi werden über ein USB-zu-Serial (UART)-Kabel ver
 1. Schließt 5V an an die Taster
 2. Verbinde die 2 außersten mit den 5V um die taster zu Versorgen
 
-![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Tastermatrix_Expander.png)
+![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Tastermatrix.png)
 
 Grün
 Weiß 
