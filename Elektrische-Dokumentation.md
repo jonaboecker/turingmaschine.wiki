@@ -143,7 +143,7 @@ schwarz(lang): Masse I/O-Expander
 
 Rot: Anschluss Taster Platine
 
-#Taster platine
+# Taster platine
 ![20250309_154536](https://github.com/user-attachments/assets/cf609a08-d4b3-40cc-98cd-fccca7d91b86)
 
 Blau: B-Eingänge,
@@ -154,3 +154,8 @@ Schwarz&weiß: taster Anschluss
 Blau: B-Eingänge,
 Gelb: A-Eingänge,
 Rot: Tasteranschluss
+
+
+# So sind die taster angeschlossen:
+
+![Taster erklärung](https://github.com/user-attachments/assets/fda39311-a0e9-4df3-bebc-4e8068765e85)
