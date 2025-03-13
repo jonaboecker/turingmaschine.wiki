@@ -131,7 +131,7 @@ Der Arduino und der Raspberry Pi werden über ein USB-zu-Serial (UART)-Kabel ver
 
 - Grün/Weiß: SDA/SCL mit den Arduino verbinden
 - Schwarz: Ground Netzteil
-- Rot: +5V Neetzteil
+- Rot: +5V Netzteil
 
 ![](https://github.com/jonaboecker/turingmaschine/blob/main/assets/Tastermatrix_h.png)
 
